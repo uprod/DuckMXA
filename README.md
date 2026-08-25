@@ -2,6 +2,8 @@
 
 Sidechain pumping without a sidechain: a tempo-synced gain envelope ducks the signal on every beat and lets it swell back — the house/electro breathing, normally obtained by compressing against the kick.
 
+![DuckMXA — the sheet](Captures/DuckMXA.png)
+
 Audio plugin (AU / VST3 / Standalone) built with [JUCE](https://juce.com). Part of the [MXA plugin suite](https://mxaudio.mescalina.fr/). macOS 11+ and Windows — Windows builds (VST3 + Standalone) are available in [Releases](https://github.com/uprod/DuckMXA/releases).
 
 ## Build
